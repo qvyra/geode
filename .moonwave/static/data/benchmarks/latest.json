@@ -34,12 +34,6 @@
 			"data": "runs/0f6881b6.json"
 		},
 		{
-			"id": "3abd0330",
-			"date": "2026-10-31T15:12:12Z",
-			"build": "0.6.1",
-			"data": "runs/3abd0330.json"
-		},
-		{
 			"id": "080eceb1",
 			"date": "2026-10-31T15:31:09Z",
 			"build": "0.6.1",
@@ -62,6 +56,12 @@
 			"date": "2026-11-20T18:27:46Z",
 			"build": "0.6.2",
 			"data": "runs/7430d4e5.json"
+		},
+		{
+			"id": "4c214551",
+			"date": "2026-12-02T02:34:30Z",
+			"build": "0.8.0",
+			"data": "runs/4c214551.json"
 		}
 	],
 	"aggregation": {
@@ -109,6 +109,13 @@
 			"note": "Loads, saves, releases and hops work as in 0.6.1, with the same requests in this run. 0.6.2 changes the kick message, an error message, the typings and the docs.",
 			"release": "v0.6.2",
 			"sourceTrees": ["01126d3aa44337c0d71067148742053004d92874"]
+		},
+		{
+			"id": "0.8.0",
+			"line": "mailbox-opt-in",
+			"note": "Added by the import on the line of the build before it.",
+			"release": "v0.8.0",
+			"sourceTrees": ["c8d2a57fc479f0ae1d6a02fe7c17b088a87664bd"]
 		}
 	],
 	"lines": [
@@ -258,15 +265,15 @@
 			"scenario": "load-new",
 			"metric": "time",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.4,
-				"median": 0.283,
+				"max": 0.65,
+				"median": 0.299,
 				"min": 0.216,
 				"n": 25,
-				"samples": [0.4, 0.333, 0.316, 0.283, 0.266, 0.366, 0.283, 0.299, 0.249, 0.332, 0.4, 0.25, 0.316, 0.283, 0.316, 0.266, 0.249, 0.249, 0.249, 0.216, 0.383, 0.249, 0.266, 0.266, 0.316],
+				"samples": [0.366, 0.283, 0.299, 0.249, 0.332, 0.4, 0.25, 0.316, 0.283, 0.316, 0.266, 0.249, 0.249, 0.249, 0.216, 0.383, 0.249, 0.266, 0.266, 0.316, 0.65, 0.384, 0.364, 0.316, 0.334],
 				"unit": "s"
 			}
 		},
@@ -275,15 +282,15 @@
 			"scenario": "load-new",
 			"metric": "time",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.383,
+				"max": 0.583,
 				"median": 0.299,
 				"min": 0.182,
 				"n": 25,
-				"samples": [0.316, 0.299, 0.299, 0.319, 0.299, 0.333, 0.333, 0.266, 0.249, 0.349, 0.383, 0.333, 0.316, 0.25, 0.316, 0.266, 0.232, 0.283, 0.182, 0.299, 0.283, 0.216, 0.299, 0.233, 0.249],
+				"samples": [0.333, 0.333, 0.266, 0.249, 0.349, 0.383, 0.333, 0.316, 0.25, 0.316, 0.266, 0.232, 0.283, 0.182, 0.299, 0.283, 0.216, 0.299, 0.233, 0.249, 0.583, 0.316, 0.332, 0.349, 0.349],
 				"unit": "s"
 			}
 		},
@@ -292,15 +299,15 @@
 			"scenario": "load-new",
 			"metric": "time",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.35,
+				"max": 0.366,
 				"median": 0.283,
 				"min": 0.216,
 				"n": 25,
-				"samples": [0.317, 0.282, 0.333, 0.249, 0.333, 0.333, 0.283, 0.266, 0.316, 0.3, 0.35, 0.266, 0.283, 0.3, 0.333, 0.216, 0.283, 0.266, 0.266, 0.25, 0.233, 0.283, 0.233, 0.233, 0.283],
+				"samples": [0.333, 0.283, 0.266, 0.316, 0.3, 0.35, 0.266, 0.283, 0.3, 0.333, 0.216, 0.283, 0.266, 0.266, 0.25, 0.233, 0.283, 0.233, 0.233, 0.283, 0.35, 0.366, 0.316, 0.316, 0.333],
 				"unit": "s"
 			}
 		},
@@ -309,15 +316,15 @@
 			"scenario": "load-new",
 			"metric": "time",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
 				"max": 0.4,
-				"median": 0.3,
+				"median": 0.316,
 				"min": 0.183,
 				"n": 25,
-				"samples": [0.266, 0.317, 0.282, 0.316, 0.266, 0.4, 0.365, 0.382, 0.332, 0.332, 0.316, 0.334, 0.282, 0.266, 0.25, 0.233, 0.283, 0.25, 0.249, 0.183, 0.266, 0.3, 0.316, 0.316, 0.333],
+				"samples": [0.4, 0.365, 0.382, 0.332, 0.332, 0.316, 0.334, 0.282, 0.266, 0.25, 0.233, 0.283, 0.25, 0.249, 0.183, 0.266, 0.3, 0.316, 0.316, 0.333, 0.316, 0.299, 0.349, 0.316, 0.266],
 				"unit": "s"
 			}
 		},
@@ -326,15 +333,15 @@
 			"scenario": "load-new",
 			"metric": "time",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.1,
+				"max": 0.116,
 				"median": 0.083,
 				"min": 0.065,
 				"n": 25,
-				"samples": [0.1, 0.083, 0.083, 0.083, 0.083, 0.1, 0.083, 0.083, 0.083, 0.083, 0.083, 0.083, 0.083, 0.083, 0.083, 0.066, 0.082, 0.066, 0.065, 0.066, 0.083, 0.083, 0.083, 0.083, 0.083],
+				"samples": [0.1, 0.083, 0.083, 0.083, 0.083, 0.083, 0.083, 0.083, 0.083, 0.083, 0.066, 0.082, 0.066, 0.065, 0.066, 0.083, 0.083, 0.083, 0.083, 0.083, 0.116, 0.116, 0.099, 0.099, 0.099],
 				"unit": "s"
 			}
 		},
@@ -365,7 +372,7 @@
 			"scenario": "load-new",
 			"metric": "requests",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -383,7 +390,7 @@
 			"scenario": "load-new",
 			"metric": "requests",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -405,7 +412,7 @@
 			"scenario": "load-new",
 			"metric": "requests",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -423,7 +430,7 @@
 			"scenario": "load-new",
 			"metric": "requests",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -441,7 +448,7 @@
 			"scenario": "load-new",
 			"metric": "requests",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -476,15 +483,15 @@
 			"scenario": "load-stored",
 			"metric": "time",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.317,
-				"median": 0.266,
+				"max": 0.333,
+				"median": 0.283,
 				"min": 0.166,
 				"n": 25,
-				"samples": [0.317, 0.25, 0.266, 0.283, 0.216, 0.233, 0.233, 0.233, 0.3, 0.266, 0.283, 0.283, 0.266, 0.283, 0.283, 0.2, 0.216, 0.183, 0.199, 0.166, 0.233, 0.3, 0.3, 0.3, 0.3],
+				"samples": [0.233, 0.233, 0.233, 0.3, 0.266, 0.283, 0.283, 0.266, 0.283, 0.283, 0.2, 0.216, 0.183, 0.199, 0.166, 0.233, 0.3, 0.3, 0.3, 0.3, 0.283, 0.266, 0.3, 0.333, 0.316],
 				"unit": "s"
 			}
 		},
@@ -493,15 +500,15 @@
 			"scenario": "load-stored",
 			"metric": "time",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.283,
-				"median": 0.233,
+				"max": 0.35,
+				"median": 0.249,
 				"min": 0.183,
 				"n": 25,
-				"samples": [0.266, 0.279, 0.216, 0.249, 0.283, 0.233, 0.233, 0.266, 0.267, 0.233, 0.233, 0.216, 0.217, 0.283, 0.2, 0.267, 0.265, 0.282, 0.249, 0.216, 0.183, 0.25, 0.216, 0.183, 0.183],
+				"samples": [0.233, 0.233, 0.266, 0.267, 0.233, 0.233, 0.216, 0.217, 0.283, 0.2, 0.267, 0.265, 0.282, 0.249, 0.216, 0.183, 0.25, 0.216, 0.183, 0.183, 0.35, 0.299, 0.316, 0.299, 0.333],
 				"unit": "s"
 			}
 		},
@@ -510,7 +517,7 @@
 			"scenario": "load-stored",
 			"metric": "time",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
@@ -518,7 +525,7 @@
 				"median": 0.266,
 				"min": 0.166,
 				"n": 25,
-				"samples": [0.216, 0.233, 0.2, 0.233, 0.316, 0.3, 0.299, 0.233, 0.233, 0.3, 0.25, 0.266, 0.333, 0.3, 0.283, 0.233, 0.266, 0.233, 0.266, 0.233, 0.183, 0.266, 0.166, 0.266, 0.266],
+				"samples": [0.3, 0.299, 0.233, 0.233, 0.3, 0.25, 0.266, 0.333, 0.3, 0.283, 0.233, 0.266, 0.233, 0.266, 0.233, 0.183, 0.266, 0.166, 0.266, 0.266, 0.3, 0.333, 0.316, 0.299, 0.299],
 				"unit": "s"
 			}
 		},
@@ -527,15 +534,15 @@
 			"scenario": "load-stored",
 			"metric": "time",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.332,
+				"max": 0.365,
 				"median": 0.266,
 				"min": 0.199,
 				"n": 25,
-				"samples": [0.3, 0.283, 0.266, 0.25, 0.282, 0.285, 0.266, 0.332, 0.265, 0.316, 0.233, 0.266, 0.283, 0.216, 0.3, 0.266, 0.199, 0.251, 0.2, 0.283, 0.266, 0.233, 0.232, 0.234, 0.25],
+				"samples": [0.285, 0.266, 0.332, 0.265, 0.316, 0.233, 0.266, 0.283, 0.216, 0.3, 0.266, 0.199, 0.251, 0.2, 0.283, 0.266, 0.233, 0.232, 0.234, 0.25, 0.266, 0.3, 0.333, 0.365, 0.349],
 				"unit": "s"
 			}
 		},
@@ -544,15 +551,15 @@
 			"scenario": "load-stored",
 			"metric": "time",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.083,
+				"max": 0.067,
 				"median": 0.033,
 				"min": 0.016,
 				"n": 25,
-				"samples": [0.033, 0.066, 0.083, 0.05, 0.05, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.016, 0.016, 0.016, 0.016, 0.016, 0.033, 0.033, 0.033, 0.033, 0.032],
+				"samples": [0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.033, 0.016, 0.016, 0.016, 0.016, 0.016, 0.033, 0.033, 0.033, 0.033, 0.032, 0.05, 0.067, 0.05, 0.066, 0.066],
 				"unit": "s"
 			}
 		},
@@ -583,7 +590,7 @@
 			"scenario": "load-stored",
 			"metric": "requests",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -601,7 +608,7 @@
 			"scenario": "load-stored",
 			"metric": "requests",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -623,7 +630,7 @@
 			"scenario": "load-stored",
 			"metric": "requests",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -641,7 +648,7 @@
 			"scenario": "load-stored",
 			"metric": "requests",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -659,7 +666,7 @@
 			"scenario": "load-stored",
 			"metric": "requests",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -694,15 +701,15 @@
 			"scenario": "save",
 			"metric": "time",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.3,
+				"max": 0.316,
 				"median": 0.233,
 				"min": 0.165,
 				"n": 25,
-				"samples": [0.3, 0.2, 0.266, 0.183, 0.25, 0.2, 0.2, 0.233, 0.283, 0.251, 0.283, 0.3, 0.25, 0.184, 0.233, 0.165, 0.166, 0.199, 0.216, 0.182, 0.233, 0.233, 0.233, 0.2, 0.217],
+				"samples": [0.2, 0.2, 0.233, 0.283, 0.251, 0.283, 0.3, 0.25, 0.184, 0.233, 0.165, 0.166, 0.199, 0.216, 0.182, 0.233, 0.233, 0.233, 0.2, 0.217, 0.316, 0.3, 0.281, 0.3, 0.316],
 				"unit": "s"
 			}
 		},
@@ -711,15 +718,15 @@
 			"scenario": "save",
 			"metric": "time",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
 				"max": 0.317,
-				"median": 0.216,
+				"median": 0.233,
 				"min": 0.149,
 				"n": 25,
-				"samples": [0.271, 0.182, 0.216, 0.25, 0.216, 0.267, 0.266, 0.233, 0.234, 0.2, 0.283, 0.266, 0.216, 0.317, 0.249, 0.2, 0.166, 0.233, 0.166, 0.2, 0.233, 0.149, 0.166, 0.216, 0.166],
+				"samples": [0.267, 0.266, 0.233, 0.234, 0.2, 0.283, 0.266, 0.216, 0.317, 0.249, 0.2, 0.166, 0.233, 0.166, 0.2, 0.233, 0.149, 0.166, 0.216, 0.166, 0.3, 0.233, 0.3, 0.283, 0.316],
 				"unit": "s"
 			}
 		},
@@ -728,7 +735,7 @@
 			"scenario": "save",
 			"metric": "time",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
@@ -736,7 +743,7 @@
 				"median": 0.233,
 				"min": 0.133,
 				"n": 25,
-				"samples": [0.283, 0.233, 0.3, 0.283, 0.25, 0.267, 0.282, 0.283, 0.183, 0.2, 0.2, 0.25, 0.233, 0.251, 0.2, 0.166, 0.166, 0.266, 0.133, 0.216, 0.233, 0.216, 0.183, 0.216, 0.2],
+				"samples": [0.267, 0.282, 0.283, 0.183, 0.2, 0.2, 0.25, 0.233, 0.251, 0.2, 0.166, 0.166, 0.266, 0.133, 0.216, 0.233, 0.216, 0.183, 0.216, 0.2, 0.25, 0.299, 0.25, 0.3, 0.267],
 				"unit": "s"
 			}
 		},
@@ -745,15 +752,15 @@
 			"scenario": "save",
 			"metric": "time",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.299,
-				"median": 0.233,
+				"max": 0.35,
+				"median": 0.249,
 				"min": 0.15,
 				"n": 25,
-				"samples": [0.2, 0.233, 0.233, 0.283, 0.233, 0.266, 0.266, 0.299, 0.249, 0.299, 0.233, 0.266, 0.283, 0.283, 0.233, 0.25, 0.2, 0.15, 0.216, 0.183, 0.183, 0.2, 0.233, 0.2, 0.233],
+				"samples": [0.266, 0.266, 0.299, 0.249, 0.299, 0.233, 0.266, 0.283, 0.283, 0.233, 0.25, 0.2, 0.15, 0.216, 0.183, 0.183, 0.2, 0.233, 0.2, 0.233, 0.25, 0.3, 0.3, 0.35, 0.233],
 				"unit": "s"
 			}
 		},
@@ -762,15 +769,15 @@
 			"scenario": "save",
 			"metric": "time",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.367,
+				"max": 0.399,
 				"median": 0.299,
 				"min": 0.199,
 				"n": 25,
-				"samples": [0.3, 0.333, 0.3, 0.333, 0.283, 0.367, 0.316, 0.283, 0.333, 0.283, 0.267, 0.299, 0.25, 0.366, 0.249, 0.25, 0.316, 0.282, 0.199, 0.299, 0.283, 0.333, 0.266, 0.35, 0.283],
+				"samples": [0.367, 0.316, 0.283, 0.333, 0.283, 0.267, 0.299, 0.25, 0.366, 0.249, 0.25, 0.316, 0.282, 0.199, 0.299, 0.283, 0.333, 0.266, 0.35, 0.283, 0.333, 0.399, 0.333, 0.316, 0.383],
 				"unit": "s"
 			}
 		},
@@ -797,7 +804,7 @@
 			"scenario": "save",
 			"metric": "requests",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -815,7 +822,7 @@
 			"scenario": "save",
 			"metric": "requests",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -833,7 +840,7 @@
 			"scenario": "save",
 			"metric": "requests",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -851,7 +858,7 @@
 			"scenario": "save",
 			"metric": "requests",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -869,7 +876,7 @@
 			"scenario": "save",
 			"metric": "requests",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -904,7 +911,7 @@
 			"scenario": "release",
 			"metric": "time",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
@@ -912,7 +919,7 @@
 				"median": 0.267,
 				"min": 0.183,
 				"n": 25,
-				"samples": [0.3, 0.349, 0.216, 0.299, 0.3, 0.267, 0.267, 0.267, 0.25, 0.3, 0.3, 0.766, 0.233, 0.233, 0.216, 0.233, 0.183, 0.2, 0.266, 0.199, 0.251, 0.282, 0.25, 0.283, 0.267],
+				"samples": [0.267, 0.267, 0.267, 0.25, 0.3, 0.3, 0.766, 0.233, 0.233, 0.216, 0.233, 0.183, 0.2, 0.266, 0.199, 0.251, 0.282, 0.25, 0.283, 0.267, 0.301, 0.333, 0.333, 0.283, 0.317],
 				"unit": "s"
 			}
 		},
@@ -921,15 +928,15 @@
 			"scenario": "release",
 			"metric": "time",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.45,
-				"median": 0.25,
+				"max": 0.367,
+				"median": 0.266,
 				"min": 0.167,
 				"n": 25,
-				"samples": [0.233, 0.45, 0.216, 0.25, 0.267, 0.3, 0.266, 0.216, 0.316, 0.3, 0.282, 0.316, 0.283, 0.25, 0.266, 0.25, 0.249, 0.25, 0.266, 0.232, 0.233, 0.233, 0.216, 0.167, 0.251],
+				"samples": [0.3, 0.266, 0.216, 0.316, 0.3, 0.282, 0.316, 0.283, 0.25, 0.266, 0.25, 0.249, 0.25, 0.266, 0.232, 0.233, 0.233, 0.216, 0.167, 0.251, 0.367, 0.349, 0.349, 0.282, 0.349],
 				"unit": "s"
 			}
 		},
@@ -938,15 +945,15 @@
 			"scenario": "release",
 			"metric": "time",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.3,
-				"median": 0.25,
+				"max": 0.332,
+				"median": 0.266,
 				"min": 0.183,
 				"n": 25,
-				"samples": [0.266, 0.283, 0.25, 0.283, 0.233, 0.266, 0.216, 0.25, 0.216, 0.3, 0.266, 0.3, 0.266, 0.233, 0.3, 0.183, 0.198, 0.25, 0.199, 0.216, 0.2, 0.283, 0.266, 0.183, 0.216],
+				"samples": [0.266, 0.216, 0.25, 0.216, 0.3, 0.266, 0.3, 0.266, 0.233, 0.3, 0.183, 0.198, 0.25, 0.199, 0.216, 0.2, 0.283, 0.266, 0.183, 0.216, 0.266, 0.316, 0.316, 0.299, 0.332],
 				"unit": "s"
 			}
 		},
@@ -955,15 +962,15 @@
 			"scenario": "release",
 			"metric": "time",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.316,
-				"median": 0.267,
+				"max": 0.349,
+				"median": 0.283,
 				"min": 0.198,
 				"n": 25,
-				"samples": [0.266, 0.3, 0.266, 0.216, 0.25, 0.283, 0.316, 0.316, 0.282, 0.299, 0.283, 0.266, 0.25, 0.283, 0.299, 0.218, 0.198, 0.2, 0.233, 0.233, 0.3, 0.299, 0.267, 0.267, 0.3],
+				"samples": [0.283, 0.316, 0.316, 0.282, 0.299, 0.283, 0.266, 0.25, 0.283, 0.299, 0.218, 0.198, 0.2, 0.233, 0.233, 0.3, 0.299, 0.267, 0.267, 0.3, 0.333, 0.267, 0.316, 0.333, 0.349],
 				"unit": "s"
 			}
 		},
@@ -972,15 +979,15 @@
 			"scenario": "release",
 			"metric": "time",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.3,
-				"median": 0.25,
+				"max": 0.35,
+				"median": 0.266,
 				"min": 0.2,
 				"n": 25,
-				"samples": [0.267, 0.267, 0.283, 0.233, 0.233, 0.233, 0.282, 0.283, 0.2, 0.267, 0.283, 0.3, 0.266, 0.25, 0.25, 0.233, 0.233, 0.266, 0.233, 0.232, 0.216, 0.233, 0.266, 0.217, 0.25],
+				"samples": [0.233, 0.282, 0.283, 0.2, 0.267, 0.283, 0.3, 0.266, 0.25, 0.25, 0.233, 0.233, 0.266, 0.233, 0.232, 0.216, 0.233, 0.266, 0.217, 0.25, 0.283, 0.283, 0.316, 0.266, 0.35],
 				"unit": "s"
 			}
 		},
@@ -1007,7 +1014,7 @@
 			"scenario": "release",
 			"metric": "requests",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1025,7 +1032,7 @@
 			"scenario": "release",
 			"metric": "requests",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1043,7 +1050,7 @@
 			"scenario": "release",
 			"metric": "requests",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1061,7 +1068,7 @@
 			"scenario": "release",
 			"metric": "requests",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1079,7 +1086,7 @@
 			"scenario": "release",
 			"metric": "requests",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1114,15 +1121,15 @@
 			"scenario": "old-releases",
 			"metric": "time",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.8,
-				"median": 0.716,
+				"max": 0.933,
+				"median": 0.733,
 				"min": 0.483,
 				"n": 15,
-				"samples": [0.666, 0.683, 0.716, 0.8, 0.65, 0.633, 0.733, 0.733, 0.716, 0.617, 0.568, 0.483, 0.767, 0.75, 0.75],
+				"samples": [0.8, 0.65, 0.633, 0.733, 0.733, 0.716, 0.617, 0.568, 0.483, 0.767, 0.75, 0.75, 0.716, 0.933, 0.85],
 				"unit": "s"
 			}
 		},
@@ -1131,15 +1138,15 @@
 			"scenario": "old-releases",
 			"metric": "time",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
 				"max": 1.083,
-				"median": 0.683,
+				"median": 0.717,
 				"min": 0.5,
 				"n": 15,
-				"samples": [0.767, 0.65, 0.55, 0.717, 0.616, 0.733, 0.667, 0.683, 0.717, 0.666, 0.5, 0.55, 0.767, 0.8, 1.083],
+				"samples": [0.717, 0.616, 0.733, 0.667, 0.683, 0.717, 0.666, 0.5, 0.55, 0.767, 0.8, 1.083, 0.733, 0.933, 0.783],
 				"unit": "s"
 			}
 		},
@@ -1148,15 +1155,15 @@
 			"scenario": "old-releases",
 			"metric": "time",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
 				"max": 5.633,
-				"median": 5.516,
+				"median": 5.533,
 				"min": 0.633,
 				"n": 15,
-				"samples": [0.633, 5.55, 5.466, 5.516, 5.6, 5.483, 5.566, 5.633, 5.516, 5.383, 0.633, 5.5, 5.616, 5.533, 5.516],
+				"samples": [5.516, 5.6, 5.483, 5.566, 5.633, 5.516, 5.383, 0.633, 5.5, 5.616, 5.533, 5.516, 5.582, 5.6, 5.55],
 				"unit": "s"
 			}
 		},
@@ -1165,15 +1172,15 @@
 			"scenario": "old-releases",
 			"metric": "time",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 7.416,
-				"median": 7.249,
+				"max": 7.349,
+				"median": 7.233,
 				"min": 0.683,
 				"n": 15,
-				"samples": [7.383, 7.399, 7.416, 7.283, 7.233, 0.683, 7.333, 7.349, 7.299, 7.216, 7.233, 7.249, 1, 0.933, 0.951],
+				"samples": [7.283, 7.233, 0.683, 7.333, 7.349, 7.299, 7.216, 7.233, 7.249, 1, 0.933, 0.951, 0.816, 7.349, 7.333],
 				"unit": "s"
 			}
 		},
@@ -1182,15 +1189,15 @@
 			"scenario": "old-releases",
 			"metric": "time",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.05,
+				"max": 0.083,
 				"median": 0.033,
 				"min": 0.016,
 				"n": 15,
-				"samples": [0.05, 0.033, 0.033, 0.05, 0.033, 0.033, 0.05, 0.033, 0.033, 0.016, 0.016, 0.016, 0.033, 0.033, 0.033],
+				"samples": [0.05, 0.033, 0.033, 0.05, 0.033, 0.033, 0.016, 0.016, 0.016, 0.033, 0.033, 0.033, 0.083, 0.049, 0.066],
 				"unit": "s"
 			}
 		},
@@ -1211,7 +1218,7 @@
 			"scenario": "old-releases",
 			"metric": "final-save-seen",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "count",
 				"passed": 15,
@@ -1223,7 +1230,7 @@
 			"scenario": "old-releases",
 			"metric": "final-save-seen",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "count",
 				"passed": 15,
@@ -1235,7 +1242,7 @@
 			"scenario": "old-releases",
 			"metric": "final-save-seen",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "count",
 				"passed": 15,
@@ -1247,7 +1254,7 @@
 			"scenario": "old-releases",
 			"metric": "final-save-seen",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "count",
 				"passed": 15,
@@ -1259,7 +1266,7 @@
 			"scenario": "old-releases",
 			"metric": "final-save-seen",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "count",
 				"passed": 0,
@@ -1293,7 +1300,7 @@
 			"scenario": "old-releases",
 			"metric": "requests",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1315,7 +1322,7 @@
 			"scenario": "old-releases",
 			"metric": "requests",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1341,7 +1348,7 @@
 			"scenario": "old-releases",
 			"metric": "requests",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1359,7 +1366,7 @@
 			"scenario": "old-releases",
 			"metric": "requests",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1377,7 +1384,7 @@
 			"scenario": "old-releases",
 			"metric": "requests",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1412,15 +1419,15 @@
 			"scenario": "old-keeps",
 			"metric": "time",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.833,
-				"median": 0.733,
+				"max": 1,
+				"median": 0.766,
 				"min": 0.65,
 				"n": 5,
-				"samples": [0.733, 0.7, 0.766, 0.65, 0.833],
+				"samples": [0.7, 0.766, 0.65, 0.833, 1],
 				"unit": "s"
 			}
 		},
@@ -1429,15 +1436,15 @@
 			"scenario": "old-keeps",
 			"metric": "time",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
-				"max": 0.783,
-				"median": 0.716,
+				"max": 0.916,
+				"median": 0.767,
 				"min": 0.633,
 				"n": 5,
-				"samples": [0.65, 0.767, 0.716, 0.633, 0.783],
+				"samples": [0.767, 0.716, 0.633, 0.783, 0.916],
 				"unit": "s"
 			}
 		},
@@ -1446,7 +1453,7 @@
 			"scenario": "old-keeps",
 			"metric": "time",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
@@ -1454,7 +1461,7 @@
 				"median": 5.6,
 				"min": 5.467,
 				"n": 5,
-				"samples": [5.5, 5.633, 5.6, 5.467, 5.6],
+				"samples": [5.633, 5.6, 5.467, 5.6, 5.616],
 				"unit": "s"
 			}
 		},
@@ -1463,15 +1470,15 @@
 			"scenario": "old-keeps",
 			"metric": "time",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
 				"max": 21.682,
-				"median": 21.349,
+				"median": 21.365,
 				"min": 21.282,
 				"n": 5,
-				"samples": [21.349, 21.282, 21.365, 21.298, 21.682],
+				"samples": [21.282, 21.365, 21.298, 21.682, 21.415],
 				"unit": "s"
 			}
 		},
@@ -1480,7 +1487,7 @@
 			"scenario": "old-keeps",
 			"metric": "time",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "timing",
 				"failed": 0,
@@ -1488,7 +1495,7 @@
 				"median": 0.033,
 				"min": 0.016,
 				"n": 5,
-				"samples": [0.033, 0.033, 0.033, 0.016, 0.066],
+				"samples": [0.033, 0.033, 0.016, 0.066, 0.049],
 				"unit": "s"
 			}
 		},
@@ -1511,7 +1518,7 @@
 			"scenario": "old-keeps",
 			"metric": "value-seen",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "values",
 				"counts": {
@@ -1525,7 +1532,7 @@
 			"scenario": "old-keeps",
 			"metric": "value-seen",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "values",
 				"counts": {
@@ -1539,7 +1546,7 @@
 			"scenario": "old-keeps",
 			"metric": "value-seen",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "values",
 				"counts": {
@@ -1553,7 +1560,7 @@
 			"scenario": "old-keeps",
 			"metric": "value-seen",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "values",
 				"counts": {
@@ -1567,7 +1574,7 @@
 			"scenario": "old-keeps",
 			"metric": "value-seen",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "values",
 				"counts": {
@@ -1603,7 +1610,7 @@
 			"scenario": "old-keeps",
 			"metric": "requests",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1625,7 +1632,7 @@
 			"scenario": "old-keeps",
 			"metric": "requests",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1651,7 +1658,7 @@
 			"scenario": "old-keeps",
 			"metric": "requests",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1669,7 +1676,7 @@
 			"scenario": "old-keeps",
 			"metric": "requests",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1687,7 +1694,7 @@
 			"scenario": "old-keeps",
 			"metric": "requests",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1721,14 +1728,14 @@
 			"scenario": "load",
 			"metric": "time",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
-				"max": 32.944,
+				"max": 32.988,
 				"min": 32.705,
 				"n": 5,
-				"samples": [32.876, 32.705, 32.86, 32.821, 32.944],
+				"samples": [32.705, 32.86, 32.821, 32.944, 32.988],
 				"unit": "s"
 			}
 		},
@@ -1737,14 +1744,14 @@
 			"scenario": "load",
 			"metric": "time",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
-				"max": 33.828,
+				"max": 33.988,
 				"min": 33.702,
 				"n": 5,
-				"samples": [33.827, 33.826, 33.825, 33.702, 33.828],
+				"samples": [33.826, 33.825, 33.702, 33.828, 33.988],
 				"unit": "s"
 			}
 		},
@@ -1753,14 +1760,14 @@
 			"scenario": "load",
 			"metric": "time",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
 				"max": 31.291,
 				"min": 31.204,
 				"n": 5,
-				"samples": [31.224, 31.291, 31.29, 31.204, 31.29],
+				"samples": [31.291, 31.29, 31.204, 31.29, 31.268],
 				"unit": "s"
 			}
 		},
@@ -1769,14 +1776,14 @@
 			"scenario": "load",
 			"metric": "time",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
-				"max": 31.59,
+				"max": 31.325,
 				"min": 31.223,
 				"n": 5,
-				"samples": [31.59, 31.324, 31.258, 31.223, 31.325],
+				"samples": [31.324, 31.258, 31.223, 31.325, 31.267],
 				"unit": "s"
 			}
 		},
@@ -1785,14 +1792,14 @@
 			"scenario": "load",
 			"metric": "time",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
 				"max": 31.073,
 				"min": 31.039,
 				"n": 5,
-				"samples": [31.057, 31.039, 31.057, 31.073, 31.058],
+				"samples": [31.039, 31.057, 31.073, 31.058, 31.068],
 				"unit": "s"
 			}
 		},
@@ -1823,7 +1830,7 @@
 			"scenario": "load",
 			"metric": "requests",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1841,7 +1848,7 @@
 			"scenario": "load",
 			"metric": "requests",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1863,7 +1870,7 @@
 			"scenario": "load",
 			"metric": "requests",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1881,7 +1888,7 @@
 			"scenario": "load",
 			"metric": "requests",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1899,7 +1906,7 @@
 			"scenario": "load",
 			"metric": "requests",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -1933,14 +1940,14 @@
 			"scenario": "save",
 			"metric": "time",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
 				"max": 1.315,
-				"min": 1.132,
+				"min": 0.249,
 				"n": 5,
-				"samples": [1.216, 1.315, 1.25, 1.132, 1.283],
+				"samples": [1.315, 1.25, 1.132, 1.283, 0.249],
 				"unit": "s"
 			}
 		},
@@ -1949,14 +1956,14 @@
 			"scenario": "save",
 			"metric": "time",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
 				"max": 1.233,
-				"min": 1.183,
+				"min": 0.266,
 				"n": 5,
-				"samples": [1.183, 1.199, 1.183, 1.231, 1.233],
+				"samples": [1.199, 1.183, 1.231, 1.233, 0.266],
 				"unit": "s"
 			}
 		},
@@ -1965,14 +1972,14 @@
 			"scenario": "save",
 			"metric": "time",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
 				"max": 0.249,
 				"min": 0.183,
 				"n": 5,
-				"samples": [0.216, 0.249, 0.249, 0.183, 0.233],
+				"samples": [0.249, 0.249, 0.183, 0.233, 0.249],
 				"unit": "s"
 			}
 		},
@@ -1981,14 +1988,14 @@
 			"scenario": "save",
 			"metric": "time",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
-				"max": 0.349,
+				"max": 0.233,
 				"min": 0.133,
 				"n": 5,
-				"samples": [0.349, 0.216, 0.216, 0.133, 0.15],
+				"samples": [0.216, 0.216, 0.133, 0.15, 0.233],
 				"unit": "s"
 			}
 		},
@@ -1997,14 +2004,14 @@
 			"scenario": "save",
 			"metric": "time",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
 				"max": 1.199,
 				"min": 1.083,
 				"n": 5,
-				"samples": [1.166, 1.199, 1.183, 1.083, 1.116],
+				"samples": [1.199, 1.183, 1.083, 1.116, 1.133],
 				"unit": "s"
 			}
 		},
@@ -2031,7 +2038,7 @@
 			"scenario": "save",
 			"metric": "requests",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -2049,7 +2056,7 @@
 			"scenario": "save",
 			"metric": "requests",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -2067,7 +2074,7 @@
 			"scenario": "save",
 			"metric": "requests",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -2085,7 +2092,7 @@
 			"scenario": "save",
 			"metric": "requests",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -2103,7 +2110,7 @@
 			"scenario": "save",
 			"metric": "requests",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -2137,14 +2144,14 @@
 			"scenario": "release",
 			"metric": "time",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
 				"max": 0.399,
-				"min": 0.166,
+				"min": 0.2,
 				"n": 5,
-				"samples": [0.166, 0.399, 0.266, 0.249, 0.2],
+				"samples": [0.399, 0.266, 0.249, 0.2, 0.233],
 				"unit": "s"
 			}
 		},
@@ -2153,14 +2160,14 @@
 			"scenario": "release",
 			"metric": "time",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
 				"max": 0.3,
-				"min": 0.216,
+				"min": 0.183,
 				"n": 5,
-				"samples": [0.216, 0.266, 0.266, 0.25, 0.3],
+				"samples": [0.266, 0.266, 0.25, 0.3, 0.183],
 				"unit": "s"
 			}
 		},
@@ -2169,14 +2176,14 @@
 			"scenario": "release",
 			"metric": "time",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
-				"max": 0.283,
+				"max": 0.25,
 				"min": 0.166,
 				"n": 5,
-				"samples": [0.283, 0.233, 0.25, 0.166, 0.2],
+				"samples": [0.233, 0.25, 0.166, 0.2, 0.2],
 				"unit": "s"
 			}
 		},
@@ -2185,14 +2192,14 @@
 			"scenario": "release",
 			"metric": "time",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
-				"max": 7.283,
+				"max": 7.083,
 				"min": 7.049,
 				"n": 5,
-				"samples": [7.283, 7.049, 7.049, 7.049, 7.083],
+				"samples": [7.049, 7.049, 7.049, 7.083, 7.082],
 				"unit": "s"
 			}
 		},
@@ -2201,14 +2208,14 @@
 			"scenario": "release",
 			"metric": "time",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "range",
 				"failed": 0,
-				"max": 0.2,
+				"max": 0.183,
 				"min": 0.116,
 				"n": 5,
-				"samples": [0.2, 0.116, 0.183, 0.116, 0.15],
+				"samples": [0.116, 0.183, 0.116, 0.15, 0.166],
 				"unit": "s"
 			}
 		},
@@ -2235,7 +2242,7 @@
 			"scenario": "release",
 			"metric": "requests",
 			"subject": "geode",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -2253,7 +2260,7 @@
 			"scenario": "release",
 			"metric": "requests",
 			"subject": "geode-mailbox",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -2271,7 +2278,7 @@
 			"scenario": "release",
 			"metric": "requests",
 			"subject": "profilestore",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -2289,7 +2296,7 @@
 			"scenario": "release",
 			"metric": "requests",
 			"subject": "profileservice",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -2307,7 +2314,7 @@
 			"scenario": "release",
 			"metric": "requests",
 			"subject": "datastore2",
-			"runs": ["3abd0330", "080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "requests",
 				"byMethod": {
@@ -2325,14 +2332,14 @@
 			"scenario": "increment",
 			"metric": "time-per-edit",
 			"subject": "geode",
-			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5"],
+			"runs": ["080eceb1", "3e27444c", "74d6b2a5", "7430d4e5", "4c214551"],
 			"value": {
 				"kind": "amount",
 				"max": 11.811,
-				"median": 11.019,
+				"median": 10.968,
 				"min": 7.894,
-				"n": 20,
-				"samples": [11.218, 11.347, 11.454, 11.021, 11.016, 7.899, 8.196, 8.267, 7.894, 8.017, 10.882, 10.976, 11.29, 10.968, 10.792, 11.602, 11.444, 11.811, 11.39, 11.337],
+				"n": 25,
+				"samples": [11.218, 11.347, 11.454, 11.021, 11.016, 7.899, 8.196, 8.267, 7.894, 8.017, 10.882, 10.976, 11.29, 10.968, 10.792, 11.602, 11.444, 11.811, 11.39, 11.337, 8.774, 8.416, 8.392, 8.436, 8.513],
 				"unit": "us"
 			}
 		}
@@ -2513,5 +2520,5 @@
 			"timingResolution": 1e-06
 		}
 	],
-	"updatedAt": "2026-11-20T18:27:46Z"
+	"updatedAt": "2026-12-02T02:34:30Z"
 }

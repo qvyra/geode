@@ -86,8 +86,14 @@
 			"date": "2026-11-20T18:27:46Z",
 			"build": "0.6.2",
 			"data": "runs/7430d4e5.json"
+		},
+		{
+			"id": "4c214551",
+			"date": "2026-12-02T02:34:30Z",
+			"build": "0.8.0",
+			"data": "runs/4c214551.json"
 		}
 	],
 	"latest": "latest.json",
-	"updatedAt": "2026-11-20T18:27:46Z"
+	"updatedAt": "2026-12-02T02:34:30Z"
 }
