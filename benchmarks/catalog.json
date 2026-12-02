@@ -196,6 +196,13 @@
 			"note": "Loads, saves, releases and hops work as in 0.6.1, with the same requests in this run. 0.6.2 changes the kick message, an error message, the typings and the docs.",
 			"release": "v0.6.2",
 			"sourceTrees": ["01126d3aa44337c0d71067148742053004d92874"]
+		},
+		{
+			"id": "0.8.0",
+			"line": "mailbox-opt-in",
+			"note": "Added by the import on the line of the build before it.",
+			"release": "v0.8.0",
+			"sourceTrees": ["c8d2a57fc479f0ae1d6a02fe7c17b088a87664bd"]
 		}
 	],
 	"subjects": [
