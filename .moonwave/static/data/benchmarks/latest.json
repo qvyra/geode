@@ -113,7 +113,7 @@
 		{
 			"id": "0.8.0",
 			"line": "mailbox-opt-in",
-			"note": "Added by the import on the line of the build before it.",
+			"note": "Loads, saves, releases and hops work as in 0.6.2, with the same requests in this run. 0.7.0 and 0.8.0 add what the bench doesn't use: a last write as each session ends, pruning, leaderstats, one Studio mode for every store, erasure across stores, and mail that reaches a loaded profile.",
 			"release": "v0.8.0",
 			"sourceTrees": ["c8d2a57fc479f0ae1d6a02fe7c17b088a87664bd"]
 		}
